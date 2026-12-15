@@ -7,6 +7,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
+      - name: schema validation on example
+        run: python tools/validate.py schema/falsifiable-claim-v1.schema.json examples/g2-vo2-mechanism.json
       - name: structure
         run: |
           test -f README.md
