@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 45 次提交 · **千界花园 J5 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-fcf/commits/main) · **千界花园 J5 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 把 G0 预注册、H9 登记、H10 验收、I1/I6 零模型统一为**一个机器可读声明格式**：主指标/零模型/阈值/停止条件/研究阶段/证据哈希/结论五态。H9 与 H10 直接消费。
 
@@ -50,12 +50,12 @@ python3 -m compileall -q .
 
 | 项目 | 关系 |
 |---|---|
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | 登记格式消费方 |
-| [garden-gatekeeper](https://github.com/yimeng2026/garden-gatekeeper) | 验收格式消费方 |
-| [garden-stage-gate](https://github.com/yimeng2026/garden-stage-gate) | 预注册格式来源 |
+| [garden-null-registry](https://github.com/YIMENGLAOSHI/garden-null-registry) | 登记格式消费方 |
+| [garden-gatekeeper](https://github.com/YIMENGLAOSHI/garden-gatekeeper) | 验收格式消费方 |
+| [garden-stage-gate](https://github.com/YIMENGLAOSHI/garden-stage-gate) | 预注册格式来源 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
